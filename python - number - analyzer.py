@@ -49,3 +49,5 @@ print(f"Negative numbers: {negative}")
 print(f"Zero numbers: {zero}")
 print(f"Even numbers: {even_nums}")
 print(f"Odd numbers: {odd_nums}")
+
+print("Running from my Codespace!")
